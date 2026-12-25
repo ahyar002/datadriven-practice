@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_cobra_5884), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-12-25 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-10-30 |
 
 <!-- datadriven:index:end -->
