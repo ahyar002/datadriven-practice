@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_cobra_5884), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-12-29 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-12-27 |
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-12-27 |
 | [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-12-27 |
