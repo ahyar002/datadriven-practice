@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/total_cobra_5884), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Pods in Distress](./practice/sql/pods-in-distress) | SQL | Easy | 2027-01-01 |
 | [The Unmatched](./practice/sql/the-unmatched) | SQL | Easy | 2026-12-31 |
 | [Fresh Trouble](./practice/sql/fresh-trouble) | SQL | Medium | 2026-12-29 |
 | [Shifting Clouds](./practice/sql/shifting-clouds) | SQL | Medium | 2026-12-27 |
